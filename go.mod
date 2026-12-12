@@ -1,8 +1,6 @@
 module github.com/minio/operator
 
-go 1.23.0
-
-toolchain go1.23.7
+go 1.25
 
 require (
 	github.com/blang/semver/v4 v4.0.0
@@ -15,7 +13,7 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/gorilla/mux v1.8.1
 	github.com/hashicorp/go-version v1.7.0
-	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/miekg/dns v1.1.64
 	github.com/minio/cli v1.24.2
 	github.com/minio/madmin-go/v3 v3.0.100
